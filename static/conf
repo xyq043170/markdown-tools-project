@@ -1,0 +1,9 @@
+{
+  "dropboxAppKey": null,
+  "dropboxAppKeyFull": null,
+  "githubClientId": null,
+  "googleClientId": null,
+  "googleApiKey": null,
+  "wordpressClientId": null,
+  "allowSponsorship": false
+}

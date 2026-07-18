@@ -1,0 +1,70 @@
+{
+  "name": "markdown-tools-project",
+  "version": "5.15.4-vite.1",
+  "description": "A Vite-powered edition of the StackEdit Markdown editor",
+  "author": "Benoit Schweblin and contributors",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/xyq043170/markdown-tools-project",
+  "bugs": {
+    "url": "https://github.com/xyq043170/markdown-tools-project/issues"
+  },
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "abcjs": "^6.6.4",
+    "aws-sdk": "^2.1380.0",
+    "babel-runtime": "^6.26.0",
+    "bezier-easing": "^1.1.0",
+    "body-parser": "^1.18.2",
+    "clipboard": "^1.7.1",
+    "compression": "^1.7.0",
+    "diff-match-patch": "^1.0.0",
+    "express": "^4.16.3",
+    "file-saver": "^1.3.8",
+    "google-id-token-verifier": "^0.2.3",
+    "handlebars": "^4.0.10",
+    "indexeddbshim": "^3.6.2",
+    "js-yaml": "^3.11.0",
+    "katex": "^0.13.0",
+    "markdown-it": "^8.4.1",
+    "markdown-it-abbr": "^1.0.4",
+    "markdown-it-deflist": "^2.0.2",
+    "markdown-it-emoji": "^1.3.0",
+    "markdown-it-footnote": "^3.0.1",
+    "markdown-it-imsize": "^2.0.1",
+    "markdown-it-mark": "^2.0.0",
+    "markdown-it-pandoc-renderer": "1.2.0",
+    "markdown-it-sub": "^1.0.0",
+    "markdown-it-sup": "^1.0.0",
+    "mermaid": "^8.9.2",
+    "mousetrap": "^1.6.1",
+    "normalize-scss": "^7.0.1",
+    "prismjs": "^1.6.0",
+    "request": "^2.85.0",
+    "serve-static": "^1.13.2",
+    "tmp": "^0.0.33",
+    "turndown": "^4.0.2",
+    "vue": "^2.7.16",
+    "vuex": "^3.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue2": "^2.3.4",
+    "autoprefixer": "^10.4.21",
+    "sass": "^1.101.0",
+    "vite": "^5.4.21",
+    "vue-template-compiler": "^2.7.16"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie <= 10"
+  ]
+}
