@@ -1,4 +1,5 @@
 import Vue from 'vue';
+import 'regenerator-runtime/runtime';
 import 'indexeddbshim/dist/indexeddbshim';
 import './styles';
 import './extensions';

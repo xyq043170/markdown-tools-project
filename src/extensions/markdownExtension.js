@@ -3,7 +3,9 @@ import markdownitAbbr from 'markdown-it-abbr';
 import markdownitDeflist from 'markdown-it-deflist';
 import markdownitFootnote from 'markdown-it-footnote';
 import markdownitMark from 'markdown-it-mark';
-import markdownitImgsize from 'markdown-it-imsize';
+// The package entry uses a Node-style dynamic require that Vite cannot bundle.
+// Its prebuilt UMD distribution contains the same plugin in a browser-safe form.
+import markdownitImgsize from 'markdown-it-imsize/dist/markdown-it-imsize';
 import markdownitSub from 'markdown-it-sub';
 import markdownitSup from 'markdown-it-sup';
 import markdownitTasklist from './libs/markdownItTasklist';
