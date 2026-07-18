@@ -17,6 +17,23 @@ export default defineConfig({
     },
   },
   publicDir: 'static',
+  css: {
+    preprocessorOptions: {
+      scss: {
+        // Keep the legacy StackEdit theme buildable while its @import-based
+        // stylesheets are incrementally migrated to Sass modules.
+        api: 'modern-compiler',
+        quietDeps: true,
+        silenceDeprecations: [
+          'import',
+          'global-builtin',
+          'color-functions',
+          'slash-div',
+          'if-function',
+        ],
+      },
+    },
+  },
   build: {
     outDir: 'dist',
     sourcemap: true,
